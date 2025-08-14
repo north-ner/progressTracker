@@ -1,0 +1,30 @@
+D:\ngoBuild>gradlew signingReport
+Starting a Gradle Daemon, 1 incompatible Daemon could not be reused, use --status for details
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\Great\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 12:7D:68:68:87:B3:24:77:CB:AC:9E:7D:58:8C:0F:95
+SHA1: 0E:E2:15:88:69:21:6B:57:28:76:F3:F0:55:4B:11:B2:9F:5B:24:43
+SHA-256: 28:8E:B4:4C:48:E6:88:6E:58:DF:B6:29:A3:72:1B:24:6B:BD:B6:88:FD:D8:DA:AF:B7:39:BE:34:42:66:8C:90
+Valid until: Wednesday, 4 August, 2055
+----------
+Variant: release
+Config: null
+Store: null
+Alias: null
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Great\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 12:7D:68:68:87:B3:24:77:CB:AC:9E:7D:58:8C:0F:95
+SHA1: 0E:E2:15:88:69:21:6B:57:28:76:F3:F0:55:4B:11:B2:9F:5B:24:43
+SHA-256: 28:8E:B4:4C:48:E6:88:6E:58:DF:B6:29:A3:72:1B:24:6B:BD:B6:88:FD:D8:DA:AF:B7:39:BE:34:42:66:8C:90
+Valid until: Wednesday, 4 August, 2055
+----------
+
+BUILD SUCCESSFUL in 43s
+1 actionable task: 1 executed
